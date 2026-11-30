@@ -86,8 +86,10 @@ Python + agentes Claude/Grok, Zero-Touch PowerShell EDR-safe y memoria operativa
 ---
 
 ## 6) Checklist al publicar en LinkedIn
-- [ ] Titular sin “Junior”
-- [ ] Acerca de pegado
-- [ ] Intelcia / Capgemini actualizados (Capgemini sin nombre de cliente interno)
-- [ ] Destacados con repos Proyección + Casa Torino OS
-- [ ] Medios de Casa Torino: solo demo / web pública / datos anonimizados
+- [x] Titular sin “Junior”
+- [x] Acerca de pegado
+- [x] Intelcia / Capgemini actualizados (Capgemini sin nombre de cliente interno)
+- [x] Destacados con repos Proyección + Casa Torino OS (+ Laboratorio Azure)
+- [x] Medios de Casa Torino: solo demo / web pública / datos anonimizados (post con cifras reales quitado de Destacado)
+- [x] En busca de empleo: cargos Cloud/DevOps/SRE (no solo SysAdmin)
+- [x] Aptitudes clave añadidas: Azure, K8s, Terraform, Python, Azure DevOps, CI/CD
